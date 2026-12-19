@@ -1,4 +1,4 @@
-## ISRAVEL Y (25018187)
+## Bavana G (26018123)
 
 # 1. List Operations in Python: Sum of List Items
 
@@ -17,7 +17,9 @@ print(sum(l))
 ```
 
 ## Output
-<img width="273" height="92" alt="Screenshot 2025-10-20 004453" src="https://github.com/user-attachments/assets/94011434-0793-4c5f-9903-80157c6869f2" />
+<img width="605" height="72" alt="image" src="https://github.com/user-attachments/assets/0a42615a-6f01-43ab-a847-86ec77ed9034" />
+
+
 
 ## Result
 Successfully wrote a Python program that calculates the **sum of all elements** in a list.
