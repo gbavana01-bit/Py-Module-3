@@ -20,6 +20,7 @@ string="google"
 print("the string is a palindrome." if string==string[::-1] else " it is not a palindrome")
 ```
 ## Output
+
 <img width="897" height="82" alt="Screenshot 2026-12-20 095320" src="https://github.com/user-attachments/assets/80a47d9e-48da-473e-a68d-e548ed2935de" />
 
 
