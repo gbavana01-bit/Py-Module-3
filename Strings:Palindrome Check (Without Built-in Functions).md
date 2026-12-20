@@ -13,6 +13,7 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 Name: Bavana G
+
 Reg no:26018123
 ```py
 string="google"
