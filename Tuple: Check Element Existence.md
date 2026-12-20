@@ -11,13 +11,13 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 
 ## 🧾 Program
 ```PY
-tuple_=eval(input())
-print('n' in tuple_)
-print('8' in tuple_)
+
 ```
 
 ## Output
-<img width="393" height="122" alt="image" src="https://github.com/user-attachments/assets/381bfe9e-0ffe-4354-97c4-789ca141072d" />
+<img width="925" height="106" alt="image" src="https://github.com/user-attachments/assets/821a58a3-0b21-439c-8cfd-679e061806b6" />
+
+
 
 
 ## Result
