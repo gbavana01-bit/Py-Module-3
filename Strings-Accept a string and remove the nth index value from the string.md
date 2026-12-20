@@ -25,7 +25,8 @@ for i in range(len(string)):
 print(es)
 ```
 ## Output
-<img width="311" height="238" alt="image" src="https://github.com/user-attachments/assets/32ff9263-fb76-49a8-953b-497d5a87bbea" />
+
+<img width="942" height="121" alt="image" src="https://github.com/user-attachments/assets/82243a84-c677-4dcc-b25d-61467bdd2b54" />
 
 ## Result
 Successfully wrote a Python program that accepts a string and removes the character at a specified index.
