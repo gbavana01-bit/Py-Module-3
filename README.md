@@ -50,7 +50,7 @@ for i in items:
 print(l)
 ```
 ## Output
-<img width="513" height="202" alt="image" src="https://github.com/user-attachments/assets/fc157eea-673a-42e8-b75c-a8e8421e6a38" />
+<img width="886" height="86" alt="image" src="https://github.com/user-attachments/assets/d7a9f253-05bf-4567-963c-271113c91b00" />
 
 ## Result
 Successfully wrote a Python program that filters out and returns all elements from a list **that do not contain the letter `'e'`**, using **regular expressions (regex)**.
