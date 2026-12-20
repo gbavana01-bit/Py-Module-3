@@ -15,6 +15,9 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
+Name: Bavana G
+
+Reg no: 26018123
 ```py
 string=input()
 n=int(input())
