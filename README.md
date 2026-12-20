@@ -82,8 +82,7 @@ for i in range(len(string)):
 print(es)
 ```
 ## Output
-<img width="942" height="121" alt="Screenshot 2026-12-20 094533" src="https://github.com/user-attachments/assets/1de8e2f3-0ee0-4979-916d-013c35220b92" 
-
+<img width="942" height="121" alt="Screenshot 2026-12-20 094533" src="https://github.com/user-attachments/assets/91d3ce23-9a96-4988-907c-57c096847ee7" />
 
 
 
